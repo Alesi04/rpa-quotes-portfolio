@@ -1,0 +1,13 @@
+{
+    "portal_a": {
+        "url": "https://quotes.toscrape.com/",
+        "selector": ".quote span.text"
+    },
+    "portal_b": {
+        "url": "https://www.w3schools.com/html/html_forms.asp",
+        "fields": {
+            "first_name": "#fname"
+        },
+        "login": null
+    }
+}
